@@ -79,7 +79,7 @@ En esta actualización, las instancias EC2 dejan de administrarse manualmente y 
 | Versión | Fecha | Descripción |
 |----------|--------|-------------|
 | **Versión 1.0** | 20 de Marzo 2026 | Implementación de una arquitectura Multi-AZ con Application Load Balancer para alta disponibilidad. |
-| **Versión 2.0** | 13 de Julio 2026 | Evolución de la arquitectura mediante Amazon EC2 Auto Scaling, incorporando Launch Templates, Auto Scaling Groups y políticas de escalamiento automático. |
+| **Versión 2.0** | 22 de Julio 2026 | Evolución de la arquitectura mediante Amazon EC2 Auto Scaling, incorporando Launch Templates, Auto Scaling Groups y políticas de escalamiento automático. |
 
 ---
 
