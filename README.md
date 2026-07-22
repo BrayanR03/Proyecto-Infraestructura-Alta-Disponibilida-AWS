@@ -183,9 +183,9 @@ El repositorio mantiene la documentación de ambas etapas del proyecto.
 
 ### 📺 Recursos del Proyecto
 
-- [🎥 Playlist del proyecto (Version 1 y 2)](https://youtube.com/playlist?list=PLx9ZJhSt41bMNlEkmo5N7Dgh0hBCkBQgj&si=uOFTAJRO85g2HQNj)
+- [🎥 Playlist del proyecto (Version 1)](https://youtube.com/playlist?list=PLx9ZJhSt41bMNlEkmo5N7Dgh0hBCkBQgj&si=uOFTAJRO85g2HQNj)
 - [💼 Publicación en LinkedIn - Version 1](https://www.linkedin.com/feed/update/urn:li:share:7440865111621271552/)
-- [💼 Publicación en LinkedIn - Version 2]()
+- [💼 Publicación en LinkedIn - Version 2](https://www.linkedin.com/posts/brayan-rafael-neciosup-bola%C3%B1os-407a59246_evoluci%C3%B3n-de-una-arquitectura-web-altamente-share-7485822348827201536-RWpk/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAD0GLAcBWgj1gDgGQecSyD8Ue9xrnAoNcp8)
 - [📄 Documentación paso a paso disponible dentro de `/documentation`](https://github.com/BrayanR03/Proyecto-Infraestructura-Alta-Disponibilida-AWS/tree/main/documentation)
 
 ---
